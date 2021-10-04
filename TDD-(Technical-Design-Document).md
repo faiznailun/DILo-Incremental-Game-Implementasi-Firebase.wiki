@@ -14,7 +14,7 @@ Incremental Game Firebase
 | 03-09-2021 | 0.1.2 | faiznailun | Change activity diagram |
 
 ## **Table of Content**
-[Template Version history](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#template)
+[Template Version history](https://github.com/faiznailun/DILo-Incremental-Game-Implementasi-Firebase/wiki/TDD-(Technical-Design-Document)#template)
 [Content version history](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#contentVersionHistory)
 [Table of Content](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#toc)
 
