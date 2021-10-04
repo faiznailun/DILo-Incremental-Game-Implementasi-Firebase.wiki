@@ -15,34 +15,35 @@ Incremental Game Firebase
 
 ## **Table of Content**
 
-[Content version history](https://github.com/faiznailun/DILo-Incremental-Game-Implementasi-Firebase/wiki/TDD-(Technical-Design-Document)#content-version-history) 
+- [**Technical Design Document**](#--technical-design-document--)
+  * [**Content version history**](#--content-version-history--)
+  * [**Table of Content**](#--table-of-content--)
+  * [**1. Introduction**](#--1-introduction--)
+    + [**1.1. Purpose &amp; Objective**](#--11-purpose--amp--objective--)
+    + [**1.2. Project Scope**](#--12-project-scope--)
+  * [**2. Technical Overview**](#--2-technical-overview--)
+    + [**2.1. Target System Requirements**](#--21-target-system-requirements--)
+    + [**2.2. Tools Used**](#--22-tools-used--)
+    + [**2.3. Engines &amp; Middleware**](#--23-engines--amp--middleware--)
+    + [**2.4. File Format**](#--24-file-format--)
+    + [**2.5. Technical Code**](#--25-technical-code--)
+  * [**3. Technical Feature**](#--3-technical-feature--)
+    + [**3.1. Unlock Resource**](#--31-unlock-resource--)
+    + [**3.2. Upgrade Level Resource**](#--32-upgrade-level-resource--)
+    + [**3.3. Auto-Collect Gold**](#--33-auto-collect-gold--)
+    + [**3.4. Tap to Collect Gold**](#--34-tap-to-collect-gold--)
+    + [**3.5. Achievement**](#--35-achievement--)
+    + [**3.6. Local Save Game**](#--36-local-save-game--)
+    + [**3.7. Cloud Save Game**](#--37-cloud-save-game--)
+  * [**4. Technical Design**](#--4-technical-design--)
+    + [**4.1. Class Diagram**](#--41-class-diagram--)
+    + [**4.2. Activity Diagram**](#--42-activity-diagram--)
+  * [**5. Administrative Data**](#--5-administrative-data--)
+    + [**5.1. Firebase**](#--51-firebase--)
+  * [**6. Other Notes**](#--6-other-notes--)
 
-[Table of Content](https://github.com/faiznailun/DILo-Incremental-Game-Implementasi-Firebase/wiki/TDD-(Technical-Design-Document)#table-of-content)
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-1. [Introduction](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#introduction)
-2. [Technical Overview](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#technicalOverview)
-
- 2.1. [Target System Requirements](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#targetSystem)
- 2.2. [Tools Used](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#toolsUsed)
- 2.3. [Engines &amp; Middleware](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#enginesAndMiddleware)
- 2.4. [File Format](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#fileFormat)
- 2.5. [Technical Code](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#technicalCode)
-3. [Technical Feature](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#technicalFeature)
- 3.1. [Unlock Resource](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#unlockResource)
- 3.2. [Upgrade Level Resource](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#upgradeResource)
- 3.3. [Auto-Collect Gold](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#autoCollect)
- 3.4. [Tap to Collect Gold](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#tapGold)
- 3.5. [Achievement](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#achievement)
- 3.6. [Local Save Game](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#localSaveGame)
- 3.7. [Cloud Save Game](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#cloudSaveGame)
-4. [Technical Design](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#technicalDesign)
- 4.1. [Class Diagram](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#classDiagram)
- 4.2. [Activity Diagram](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#activityDiagram)
-5. [Administrative Data](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#administrativeData)
- 5.1. [Firebase](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#firebase)
-6. [Other Notes](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#notes)
-
-![](RackMultipart20211004-4-ej7m7c_html_bf71cd7331c6ff80.gif)
 
 ## **1. Introduction**
 
