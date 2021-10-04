@@ -51,7 +51,7 @@ Incremental Game adalah sebuah game dimana _player_ mendapatkan _Gold_ secara ot
 
 Incremental Game ditargetkan untuk pemain _casual_ yang tidak ingin bermain terlalu sering melainkan hanya untuk menghabiskan waktu. Kategori permainan ini adalah _Game Idle_ dimana pemain tidak perlu melakukan apapun untuk bermain. Permainan ini bertujuan untuk meng-_upgrade_ setiap _resource_ yang ada untuk meningkatkan _level_-nya dan mendapatkan _gold_ lebih banyak dari _resource_ tersebut dengan jumlah yang sesuai _level_ dari _resource_-nya.
 
-**1.2. Project Scope**
+### **1.2. Project Scope**
 
 Pada permainan ini akan diimplementasikan fitur-fitur berikut:
 
@@ -65,14 +65,14 @@ Pada permainan ini akan diimplementasikan fitur-fitur berikut:
 
 ![](RackMultipart20211004-4-oohwc4_html_bf71cd7331c6ff80.gif)
 
-**2. Technical Overview**
+## **2. Technical Overview**
 
-**2.1. Target System Requirements**
+### **2.1. Target System Requirements**
 
 **Platform/OS: ** Android 4.1 API Level 16
 **RAM: ** 512MB
 
-**2.2. Tools Used**
+### **2.2. Tools Used**
 
 | **Users** | **Tool** | **Use** |
 | --- | --- | --- |
@@ -82,27 +82,27 @@ Pada permainan ini akan diimplementasikan fitur-fitur berikut:
 | **Prog** | Unity | 2018.3.6f1 |
 | **Prog** | Firebase SDK | Firebase Unity SDK |
 
-**2.3. Engines &amp; Middleware**
+### **2.3. Engines &amp; Middleware**
 
 Game ini akan dibuat dengan menggunakan Unity2D game engine. UI dalam game pun akan menggunakan fitur Canvas UI dari Unity untuk mempermudah pengerjaan. Untuk fitur _save cloud_ akan menggunakan Firebase yang diakses dengan library dari Firebase Unity SDK.
 
-**2.4. File Format**
+### **2.4. File Format**
 
 | **Assets** | .png | Images used in game |
 | --- | --- | --- |
 | **Code script** | .cs | Game script |
 
-**2.5. Technical Code**
+## **2.5. Technical Code**
 
-**2.5.1. Technical Specification**
+### **2.5.1. Technical Specification**
 
 | **Platform:** | Android Mobile |
 | --- | --- |
 | **Programming language:** | C# |
 
-**3. Technical Feature**
+## **3. Technical Feature**
 
-**3.1. Unlock Resource**
+### **3.1. Unlock Resource**
 
 _Resource_ dalam game ini ada 4 macam yaitu:
 
@@ -121,7 +121,7 @@ Setiap _ **resource unlock cost** _ merupakan _game object_ sehingga ketika _gam
 
 Fitur _unlock resource_ akan menggunakan implementasi 1 karena lebih mudah dalam pengerjaannya.
 
-**3.2. Upgrade Level Resource**
+### **3.2. Upgrade Level Resource**
 
 Setiap _resource_ dapat diupgrade _level_-nya sehingga _gold_ yang didapatkan dari _resource_ itu lebih banyak
 
@@ -133,7 +133,7 @@ Tingkat _level_ disimpan di dalam _property_ pada kelas masing-masing _resource_
 
 Menggunakan _private property_ sehingga _level_ tidak dapat diubah oleh kelas lain.
 
-**3.3. Auto-Collect Gold**
+### **3.3. Auto-Collect Gold**
 
 _Player_ akan mendapatkan _gold_ secara otomatis tanpa perlu _tap_ koin setiap detik. Jumlah _gold_ yang didapatkan per detik adalah 10% dari _output gold_ normal (dengan _tap_ koin)
 
@@ -145,7 +145,7 @@ _Game manager_ akan mengeksekusi fungsi _auto-collect_ setiap detik. Dalam fungs
 
 Karena _property_ total _gold_ memiliki _access private_ maka eksekusi _auto-collect_ harus dilakukan di dalam Game Manager.
 
-**3.4. Tap to Collect Gold**
+### **3.4. Tap to Collect Gold**
 
 _Player_ dapat men-_tap_ ikon koin pada layar untuk mendapatkan _gold_ lebih banyak. Banyaknya _gold_ yang didapat setiap _tap_ adalah total _output gold_ setiap _resource_ yang sudah ter-_unlock_. _Output_ setiap _resource_ dihitung dengan rumus
 BaseOutput \* level.
@@ -158,7 +158,7 @@ Membuat _game object_ Tap Area yang mencakup semua area yang dapat di _tap_ oleh
 
 Dengan menggunakan Tap Area maka _player_ tidak harus _tap_ koin dengan sangat akurat, dengan begitu player dapat _tap_ dimana saja asal didalam Tap Area tersebut.
 
-**3.5. Achievement**
+### **3.5. Achievement**
 
 _Player_ akan mendapatkan _achievement_ setiap kali _unlock resource_ baru.
 
@@ -170,7 +170,7 @@ Buat singleton untuk meng-_handle_ ketika _player unlock resource_ baru.
 
 Untuk meng-_handle_ _achievement_ hanya diperlukan satu _instance_ saja, oleh karena itu gunakan singleton.
 
-**3.6. Local Save Game**
+### **3.6. Local Save Game**
 
 Semua _progress player_ akan disimpan di sebuah _file save game_, sehingga ketika _game_ keluar _progress_ tidak di-_reset_.
 
@@ -186,7 +186,7 @@ Buat _file save game_ secara manual sehingga dapat dienkripsi dengan metode apap
 
 _Save game_ akan menggunakan PlayerPrefs, karena lebih cepat pengerjaannya dan sudah didukung oleh Unity.
 
-**3.7. Cloud Save Game**
+### **3.7. Cloud Save Game**
 
 _Save game_ lokal akan dikirim ke _server cloud_.
 
@@ -204,25 +204,25 @@ _File save game_ akan disimpan di Storage Firebase, karena lebih mudah implement
 
 ![](RackMultipart20211004-4-oohwc4_html_bf71cd7331c6ff80.gif)
 
-**4. Technical Design**
+## **4. Technical Design**
 
-**4.1. Class Diagram**
+### **4.1. Class Diagram**
 
 ![](RackMultipart20211004-4-oohwc4_html_85f52edde2e07bb6.jpg)
 
-**4.2. Activity Diagram**
+### **4.2. Activity Diagram**
 
 ![](RackMultipart20211004-4-oohwc4_html_1bf69eb467cf4949.jpg)
 
 ![](RackMultipart20211004-4-oohwc4_html_bf71cd7331c6ff80.gif)
 
-**5. Administrative Data**
+## **5. Administrative Data**
 
-**5.1. Firebase**
+### **5.1. Firebase**
 
 | **Email** | Send message to [faiznailun](https://github.com/faiznailun) for information. |
 | --- | --- |
 
-**6. Other Notes**
+## **6. Other Notes**
 
 Dokumen TDD ini digunakan untuk menyelesaikan tugas DiLo Game Academy.
