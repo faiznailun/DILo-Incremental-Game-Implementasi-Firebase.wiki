@@ -42,7 +42,6 @@ Incremental Game Firebase
     + [**5.1. Firebase**](#--51-firebase--)
   * [**6. Other Notes**](#--6-other-notes--)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
 ## **1. Introduction**
