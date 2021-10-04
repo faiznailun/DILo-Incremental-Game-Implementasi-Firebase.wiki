@@ -92,9 +92,9 @@ Game ini akan dibuat dengan menggunakan Unity2D game engine. UI dalam game pun a
 | --- | --- | --- |
 | **Code script** | .cs | Game script |
 
-## **2.5. Technical Code**
+### **2.5. Technical Code**
 
-### **2.5.1. Technical Specification**
+**2.5.1. Technical Specification**
 
 | **Platform:** | Android Mobile |
 | --- | --- |
