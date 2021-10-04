@@ -16,10 +16,12 @@ Incremental Game Firebase
 ## **Table of Content**
 
 [Content version history](https://github.com/faiznailun/DILo-Incremental-Game-Implementasi-Firebase/wiki/TDD-(Technical-Design-Document)#content-version-history) 
+
 [Table of Content](https://github.com/faiznailun/DILo-Incremental-Game-Implementasi-Firebase/wiki/TDD-(Technical-Design-Document)#table-of-content)
 
 1. [Introduction](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#introduction)
 2. [Technical Overview](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#technicalOverview)
+
  2.1. [Target System Requirements](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#targetSystem)
  2.2. [Tools Used](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#toolsUsed)
  2.3. [Engines &amp; Middleware](https://github.com/cloudenum/Incremental-Game-Firebase/wiki/TDD#enginesAndMiddleware)
