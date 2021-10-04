@@ -4,7 +4,7 @@ Incremental Game Firebase
 
 ![](RackMultipart20211004-4-oohwc4_html_bf71cd7331c6ff80.gif)
 
-# **Content version history**
+## **Content version history**
 
 | **Time** | **Ver** | **Author** | **Changes** |
 | --- | --- | --- | --- |
@@ -13,11 +13,11 @@ Incremental Game Firebase
 | 30-09-2021 | 0.1.1 | faiznailun | Fix some formats |
 | 03-09-2021 | 0.1.2 | faiznailun | Change activity diagram |
 
-# **Table of Content**
+## **Table of Content**
 
 Template Version history
 Content version history
-Table of Content
+## Table of Content
 
 1. Introduction
 2. Technical Overview
