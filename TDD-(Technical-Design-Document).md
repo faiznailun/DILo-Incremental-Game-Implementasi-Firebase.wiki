@@ -2,7 +2,6 @@
 
 Incremental Game Firebase
 
-![](RackMultipart20211004-4-oohwc4_html_bf71cd7331c6ff80.gif)
 
 ## **Content version history**
 
@@ -63,7 +62,6 @@ Pada permainan ini akan diimplementasikan fitur-fitur berikut:
 - _Local save game_
 - _Cloud save game_
 
-![](RackMultipart20211004-4-oohwc4_html_bf71cd7331c6ff80.gif)
 
 ## **2. Technical Overview**
 
@@ -208,13 +206,11 @@ _File save game_ akan disimpan di Storage Firebase, karena lebih mudah implement
 
 ### **4.1. Class Diagram**
 
-![](RackMultipart20211004-4-oohwc4_html_85f52edde2e07bb6.jpg)
+![](https://camo.githubusercontent.com/c90473b85165b9d52b2ba3c786c437e39d2b15aac9b898a822981bf1c2fd817a/68747470733a2f2f692e696d6775722e636f6d2f6c6f61686258662e6a7067)
 
 ### **4.2. Activity Diagram**
 
-![](RackMultipart20211004-4-oohwc4_html_1bf69eb467cf4949.jpg)
-
-![](RackMultipart20211004-4-oohwc4_html_bf71cd7331c6ff80.gif)
+![](https://camo.githubusercontent.com/1aecd718975b2cfcc4bb7a0f86cbad117dffaa920efa08f937d9d48f5fcadfff/68747470733a2f2f692e696d6775722e636f6d2f51495649784f352e6a7067)
 
 ## **5. Administrative Data**
 
