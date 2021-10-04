@@ -17,7 +17,7 @@ Incremental Game Firebase
 
 Template Version history
 Content version history
-## Table of Content
+Table of Content
 
 1. Introduction
 2. Technical Overview
@@ -43,11 +43,11 @@ Content version history
 
 ![](RackMultipart20211004-4-oohwc4_html_bf71cd7331c6ff80.gif)
 
-**1. Introduction**
+## **1. Introduction**
 
 Incremental Game adalah sebuah game dimana _player_ mendapatkan _Gold_ secara otomatis atau melakukan _tap-tap_ pada koin. Game ini akan mengimplementasikan konsep Singleton dalam Object Oriented Programming (OOP).
 
-**1.1. Purpose &amp; Objective**
+### **1.1. Purpose &amp; Objective**
 
 Incremental Game ditargetkan untuk pemain _casual_ yang tidak ingin bermain terlalu sering melainkan hanya untuk menghabiskan waktu. Kategori permainan ini adalah _Game Idle_ dimana pemain tidak perlu melakukan apapun untuk bermain. Permainan ini bertujuan untuk meng-_upgrade_ setiap _resource_ yang ada untuk meningkatkan _level_-nya dan mendapatkan _gold_ lebih banyak dari _resource_ tersebut dengan jumlah yang sesuai _level_ dari _resource_-nya.
 
